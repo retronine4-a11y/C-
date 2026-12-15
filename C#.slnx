@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="01_Intro/01_Intro.csproj" />
   <Project Path="02_Array/02_Array.csproj" Id="5be4ba5b-8b29-4377-9c87-90c6a28b5819" />
+  <Project Path="03_String/03_String.csproj" Id="3e97c29f-4423-4d10-a93e-393f0278d902" />
 </Solution>
